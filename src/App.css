@@ -1,0 +1,126 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa, #e4e8f0);
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+/* ===== CV Container ===== */
+.cv {
+  max-width: 850px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eef0f3;
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.header h2 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-top: 0.3rem;
+}
+
+/* ===== Intro ===== */
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  color: #4b5563;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ===== Section Titles ===== */
+h2 {
+  font-size: 1.4rem;
+  color: #111827;
+  margin: 2rem 0 1rem;
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+}
+
+/* ===== Skills ===== */
+.skills ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.8rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.skills li {
+  background: #f9fafb;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+  color: #374151;
+  transition: all 0.2s ease-in-out;
+}
+
+.skills li:hover {
+  transform: translateY(-2px);
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+/* ===== Paragraphs ===== */
+p {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Links ===== */
+p a {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Optional: Section Spacing ===== */
+.section {
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .cv {
+    padding: 1.5rem;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+}
